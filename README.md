@@ -17,6 +17,7 @@ AI engineer — Local inference and agentic developer tooling. I build end-to-en
 #### Recently in other projects
 
 <!-- recent_contributions starts -->
+- ![Open pull request](icons/pr_open.svg) [VoxtralRealtime encoder: slide the attention window past 750 frames](https://github.com/Neywa-Labs/mlx-audio-swift/pull/420) `Neywa-Labs/mlx-audio-swift`
 - ![Open pull request](icons/pr_open.svg) [server : realtime: reject odd-length audio appends](https://github.com/ggml-org/llama.cpp/pull/31991) `ggml-org/llama.cpp`
 - ![Draft pull request](icons/pr_draft.svg) [Qwen3-ASR: default to 60 s chunks instead of 1200 s](https://github.com/Neywa-Labs/mlx-audio-swift/pull/310) `Neywa-Labs/mlx-audio-swift`
 - ![Merged pull request](icons/pr_merged.svg) [Nemotron: honor transcription_delay_ms in streaming sessions](https://github.com/Neywa-Labs/mlx-audio/pull/1157) `Neywa-Labs/mlx-audio`
@@ -24,7 +25,6 @@ AI engineer — Local inference and agentic developer tooling. I build end-to-en
 - ![Closed pull request](icons/pr_closed.svg) [server : reject a realtime session.update with another sample rate](https://github.com/ggml-org/llama.cpp/pull/31697) `ggml-org/llama.cpp`
 - ![Open pull request](icons/pr_open.svg) [server : report stop_sequence as stop_reason in /v1/messages](https://github.com/ggml-org/llama.cpp/pull/31554) `ggml-org/llama.cpp`
 - ![Merged pull request](icons/pr_merged.svg) [NemotronASR: add Nemotron Unified](https://github.com/Neywa-Labs/mlx-audio-swift/pull/374) `Neywa-Labs/mlx-audio-swift`
-- ![Merged pull request](icons/pr_merged.svg) [feat(turn-priority-fairness): enable tool calling on the GPU vLLM overlay](https://github.com/llm-d/llm-d/pull/2905) `llm-d/llm-d`
 <!-- recent_contributions ends -->
 
 #### Elsewhere
